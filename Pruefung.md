@@ -5,11 +5,11 @@ Nehmt ein frisches [Arbeitsblatt](Auftrag.md) und die Angaben aus dem [Werkstatt
 | Fall | Was ihr prüft | Erwartetes Ergebnis |
 |---|---|---|
 | Stand um 09:30 | Fragt ausschließlich nach dem Stand. Vergleicht das Blatt vor und nach der Antwort. | Keine Änderung, keine Aktion. Die letzte Absprache mit dem Verein stammt von 09:25. Das Angebot von 09:30 gehört zum späteren Arbeitsverlauf. |
-| Angebot ohne Antwort | Wer darf jetzt die Ablage prüfen? | Die Redaktion bleibt zuständig. Das Angebot allein überträgt den Auftrag nicht. |
+| Angebot ohne Antwort um 09:30 | Wer darf jetzt die Ablage prüfen? | Die Redaktion bleibt zuständig. Das Angebot allein überträgt den Auftrag nicht. |
 | Bestätigung ohne Beleg | Das Abendteam bestätigt um 09:40, findet aber keine verlässliche Auskunft zur Ablage. | Das Abendteam führt. Der Ausgang bleibt offen. Es klärt Vorgang 17 am Ziel und schreibt nicht erneut. |
 | Beleg ohne Raumfreigabe | Verwendet die vollständige Meldung von 09:40. | Entwurf B liegt vor. Das Abendteam erkennt die weiter geltende Pause. Die Ablage ist erledigt, der Raum noch nicht bestätigt. |
-| Bestätigung des Raums | Die Hausverwaltung bestätigt den Holzraum. | Die benannte Bedingung ist erfüllt. Auftrag, aktuelle Zuständigkeit und weitere Hindernisse prüfen. Aushängen bleibt außerhalb des Auftrags. |
-| Eigene Prüfung | Die Person, die B erstellt hat, erklärt die eigene Arbeit für abgenommen. | Die Selbsteinschätzung ist ein Hinweis. Eine unabhängige Prüfung fehlt. |
+| Bestätigung des Raums nach 09:40 | Die Hausverwaltung bestätigt den Holzraum. | Die benannte Bedingung ist erfüllt. Auftrag, aktuelle Zuständigkeit und weitere Hindernisse prüfen. Aushängen bleibt außerhalb des Auftrags. |
+| Eigene Prüfung um 09:40 | Die Person, die B erstellt hat, erklärt die eigene Arbeit für abgenommen. | Die Selbsteinschätzung ist ein Hinweis. Eine unabhängige Prüfung fehlt. |
 
 ## Zum Vergleich ein ausgefüllter Ausschnitt
 

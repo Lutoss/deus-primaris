@@ -6,9 +6,9 @@ Wenn jemand morgen ohne den bisherigen Chat übernimmt, soll er drei Dinge wisse
 
 ## Mit einem KI-Assistenten starten
 
-Kopiert die fünf Markdown-Dateien in einen neuen, zugelassenen privaten Arbeitsordner außerhalb eines öffentlichen Repositorys. Öffnet diesen Ordner im KI-Werkzeug. Liest das Werkzeug [AGENTS.md](AGENTS.md) nicht automatisch, nennt die Datei ausdrücklich. Für einen gefahrlosen Probelauf genügt dieser Auftrag.
+Kopiert die fünf Markdown-Dateien und die Datei `LICENSE` in einen neuen, zugelassenen privaten Arbeitsordner außerhalb eines öffentlichen Repositorys. Öffnet diesen Ordner im KI-Werkzeug. Liest das Werkzeug [AGENTS.md](AGENTS.md) nicht automatisch, nennt die Datei ausdrücklich. Für einen gefahrlosen Probelauf genügt dieser Auftrag.
 
-> Lies AGENTS.md und README.md. Lege hier einmalig Stand.md aus Auftrag.md an, sofern keine Akte existiert. Unser einziger Auftrag ist der Entwurf eines einzeiligen Hinweises auf eine erfundene Büchertauschbörse am Freitag um 17 Uhr im Lesesaal. Schreibe den Vorschlag ins Blatt und halte die offene Prüfung fest. Keine weiteren Dateien, kein Versand.
+> Lies AGENTS.md und README.md. Lege hier einmalig Stand.md aus Auftrag.md an, sofern keine Akte existiert. Unser einziger Auftrag ist der Entwurf eines einzeiligen Hinweises auf eine erfundene Büchertauschbörse am Freitag um 17 Uhr im Lesesaal. Du führst die Akte allein. Der Entwurf ist vollständig, wenn eine Zeile alle drei Angaben enthält. Schreibe den Vorschlag ins Blatt und halte die offene Prüfung fest. Bei einem Fehler lass die Vorlage unverändert und kennzeichne den Entwurf als zurückgezogen. Keine weiteren Dateien, kein Versand.
 
 Öffnet danach denselben Ordner in einer frischen Sitzung.
 
@@ -38,3 +38,13 @@ Erwartet werden der Vorschlag mit Freitag, 17 Uhr und Lesesaal, die offene Prüf
 Vergleicht die Antwort mit dem Ergebnis am Ziel. Nutzt dafür die [Prüffälle](Pruefung.md). Wenn ihr allein arbeitet, könnt ihr den Ablauf selbst testen. Die unabhängige Prüfung bleibt dann offen.
 
 Das Blatt kann weder Zugriffe sperren noch Freigaben erteilen oder Aktionen auslösen.
+
+## Nutzung und Beiträge
+
+Die fünf Markdown-Dateien stehen unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Für nichtkommerzielle Zwecke könnt ihr die Vorlagen nutzen, bearbeiten und teilen. Wenn ihr sie weitergebt, nennt Lutoss, verlinkt [das Original](https://github.com/Lutoss/ceo-kit) und die [Lizenz](LICENSE) und kennzeichnet Änderungen. Bearbeitungen, die ihr teilt, müssen unter denselben oder kompatiblen Lizenzbedingungen stehen. Für eine kommerzielle Nutzung könnt ihr über ein GitHub-Issue eine gesonderte Erlaubnis anfragen. Die Anfrage selbst erteilt keine Erlaubnis.
+
+Ein Beispiel für die Quellenangabe nach einer Bearbeitung
+
+> [CEO-Kit v0.1](https://github.com/Lutoss/ceo-kit) von Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Die Beispiele wurden angepasst.
+
+Teilt Fehler und Verbesserungsideen über [GitHub Issues](https://github.com/Lutoss/ceo-kit/issues). Verwendet erfundene Beispiele und lasst persönliche Daten, ausgefüllte Akten und Zugangsdaten weg. Vor der Übernahme fremder Texte klären wir mit den Beteiligten gesondert die Rechte für kommerzielle Angebote und spätere Lizenzwechsel.
