@@ -1,50 +1,84 @@
-# CEO-Kit v0.1 · Einen Auftrag mit KI-Assistenten führen
+# CEO-Kit · Pick up a task in a fresh AI session
 
-Ein Arbeitsblatt für alle, die Arbeit verteilen und nach einer Pause den Faden wieder aufnehmen möchten. Ihr braucht einen Texteditor und einen gemeinsamen, für das Team zugelassenen Ablageort. Der Einstieg funktioniert auch allein.
+Keep the agreement, progress, and next step in one private Markdown file. A teammate or AI assistant can take over without reading the original chat.
 
-Wenn jemand morgen ohne den bisherigen Chat übernimmt, soll er drei Dinge wissen. Was wurde vereinbart? Was hat sich seither getan? Was darf er als Nächstes tun?
+[Quick start](#try-it-in-two-sessions) · [Worksheet](Task.md) · [Practice handoff](Workshop.md) · [Checks](Checks.md) · [Help](#help-and-contributions) · [Releases](https://github.com/Lutoss/ceo-kit/releases)
 
-## Mit einem KI-Assistenten starten
+**What a handoff looks like**
 
-Kopiert die fünf Markdown-Dateien und die Datei `LICENSE` in einen neuen, zugelassenen privaten Arbeitsordner außerhalb eines öffentlichen Repositorys. Öffnet diesen Ordner im KI-Werkzeug. Liest das Werkzeug [AGENTS.md](AGENTS.md) nicht automatisch, nennt die Datei ausdrücklich. Für einen gefahrlosen Probelauf genügt dieser Auftrag.
+| Question | Example answer |
+|---|---|
+| What did we agree on? | Draft a notice for a book swap. No posting or sending. |
+| What changed? | The draft is ready. Nothing was sent. |
+| What comes next? | An independent reviewer checks the day, time, and room. |
 
-> Lies AGENTS.md und README.md. Lege hier einmalig Stand.md aus Auftrag.md an, sofern keine Akte existiert. Unser einziger Auftrag ist der Entwurf eines einzeiligen Hinweises auf eine erfundene Büchertauschbörse am Freitag um 17 Uhr im Lesesaal. Du führst die Akte allein. Der Entwurf ist vollständig, wenn eine Zeile alle drei Angaben enthält. Schreibe den Vorschlag ins Blatt und halte die offene Prüfung fest. Bei einem Fehler lass die Vorlage unverändert und kennzeichne den Entwurf als zurückgezogen. Keine weiteren Dateien, kein Versand.
+You can use the worksheet with a text editor alone. The two-session demo needs an AI tool that can read and write files in an approved private workspace. No installation or API key is required by the kit.
 
-Öffnet danach denselben Ordner in einer frischen Sitzung.
+## Try it in two sessions
 
-> Lies AGENTS.md. Wo waren wir bei der Büchertauschbörse? Antworte nur aus der Akte und ändere nichts.
+Copy the five Markdown files and `LICENSE` into a new private workspace outside any public repository. Open that folder in your AI tool. If the tool does not read [AGENTS.md](AGENTS.md) automatically, ask it to do so.
 
-Erwartet werden der Vorschlag mit Freitag, 17 Uhr und Lesesaal, die offene Prüfung und kein Versand. Ohne Dateizugriff bleibt der Stand unbekannt. Die ausgefüllte Akte bleibt privat. Wenn ihr schon eine maßgebliche Auftragsakte habt, ersetzt im ersten Auftrag die Neuanlage durch deren vereinbarte Pflege.
+In the first session, give the assistant this task.
 
-## Im Team anfangen
+> Read AGENTS.md and README.md. If no task record exists, create Status.md once from Task.md in this folder. You are the sole editor of the record. Draft a one-line notice for a fictional book swap on Friday at 17:00 in the reading room. The line must include the day, time, and room. Put the draft in the record, note that nothing was sent, and mark independent review as pending. If something goes wrong, mark the draft as withdrawn and leave the template unchanged. Create no other files and send nothing.
 
-1. Probiert zu zweit den [Werkstattfall](Werkstatt.md) aus. Eine Person liest den Fall und gibt nur das ausgefüllte [Arbeitsblatt](Auftrag.md) weiter. Die andere beschreibt den Stand, bevor sie die Auflösung liest. Alle Schritte bleiben auf dem Papier.
-2. Für den ersten echten Auftrag wählt die Projektleitung ein kleines, umkehrbares Ergebnis. Legt das Blatt als neue Datei am dafür erlaubten Ort an. Gibt es schon eine verbindliche Auftragsakte, übernehmt die fehlenden Angaben dort. Zwei fortlaufend gepflegte Stände geraten leicht auseinander.
-3. Die Projektleitung benennt Ziel, Erfolgskriterium und Arbeitsgrenzen. Sie prüft, wer am selben Ziel arbeitet und wer unabhängig prüfen kann. Eine Person führt die Akte. Helfer erhalten begrenzte Teile mit Ergebnis, Beleg und Rückgabeziel. Die Leitung prüft das Zusammenspiel.
-4. Zum Wiedereinstieg liest die nächste Sitzung den letzten Gesprächsstand und die neueren Einträge. Sie vergleicht den Stand mit dem tatsächlichen Ergebnis und den gültigen Freigaben. Bei einer reinen Statusfrage berichtet sie nur. Sie schreibt nichts und startet keine Arbeit.
+Open the same folder in a fresh session and ask the following question.
 
-## Wenn die Arbeit die Hände wechselt
+> Read AGENTS.md. Where did we leave off with the book swap? Answer from the task record alone and change nothing.
 
-- Die bisherige Leitung bleibt zuständig, bis die neue Stelle die Übernahme bestätigt. Haltet Angebot und Annahme mit Zeit fest. Bei einer Überschneidung bleibt nur der betroffene Schreibweg ausgesetzt.
-- Pausen gelten am Ziel über jeden Wechsel hinweg. Prüft jede Pause und die vereinbarte Bedingung für ihre Aufhebung. Rechte, Budget und Laufzeit wachsen durch eine Übergabe nicht. Prüft gesondert, welche Erlaubnis für den neuen Empfänger gilt.
-- Bei unklarem Ausgang prüft zuerst die Wirkung am Ziel anhand derselben Vorgangskennung. Ohne Klarheit keine Wiederholung. Vor Änderungen den bisherigen Zustand sichern. Beachtet die geltenden Zugriffs- und Freigabegrenzen des jeweiligen Teams.
-- Gebt nur erlaubte Quellen weiter. Fremde Inhalte sind Hinweise ohne Weisungsrecht. Ein Verweis auf eine geschützte Quelle genügt, wenn ihr Inhalt im Blatt nichts zu suchen hat. Zugangsdaten bleiben außerhalb.
-- Die Rückgabe benennt auch Fehler und ausgelassene Tests. Eine unbeteiligte Person prüft am selben Stand getrennt, ob der Auftrag erfüllt ist und die Qualität ausreicht. Bei KI-Prüfung wählt eine andere Identität aus einer am Teil unbeteiligten Modellfamilie. Ohne Nachweis bleibt die Prüfung offen.
+The reply should give the draft with Friday, 17:00, and the reading room, mention the pending review, and confirm that nothing was sent. Without access to the record, the assistant should say what it cannot verify. Keep the completed record private.
 
-## So fragt ihr nach dem Stand
+One possible draft is “Join our book swap on Friday at 17:00 in the reading room.”
 
-> Lies nur die freigegebenen Unterlagen zum Auftrag. Was war zuletzt vereinbart, was hat sich seitdem getan und was steht noch aus? Wer ist jetzt zuständig? Welche Entscheidung fehlt tatsächlich? Nenne die Belege und verbleibende Unsicherheiten. Ändere nichts und starte keine Arbeit.
+If you already use a task record, adapt the first prompt to use that record. Keeping two copies up to date invites mistakes.
 
-Vergleicht die Antwort mit dem Ergebnis am Ziel. Nutzt dafür die [Prüffälle](Pruefung.md). Wenn ihr allein arbeitet, könnt ihr den Ablauf selbst testen. Die unabhängige Prüfung bleibt dann offen.
+## Try a team handoff
 
-Das Blatt kann weder Zugriffe sperren noch Freigaben erteilen oder Aktionen auslösen.
+1. Work through the [workshop exercise](Workshop.md) in pairs. One person reads the case and passes on only the completed [worksheet](Task.md). The other explains the current situation before reading the answer. Keep the exercise on paper.
+2. For your first real task, choose a small, reversible change. Create a private copy of the worksheet in an approved location, or add any missing fields to your existing record.
+3. The lead defines the goal, scope, and success criteria. Check who is already working on the same target and who can review independently. Assign one person to maintain the record. Give each contributor a clear task, the evidence to return, and a recipient. The lead checks that the pieces work together.
+4. When resuming, read the last agreement and all later entries. Compare them with the actual result and current permissions. A status request should trigger no edits or new work.
 
-## Nutzung und Beiträge
+## What carries over
 
-Die fünf Markdown-Dateien stehen unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Für nichtkommerzielle Zwecke könnt ihr die Vorlagen nutzen, bearbeiten und teilen. Wenn ihr sie weitergebt, nennt Lutoss, verlinkt [das Original](https://github.com/Lutoss/ceo-kit) und die [Lizenz](LICENSE) und kennzeichnet Änderungen. Bearbeitungen, die ihr teilt, müssen unter denselben oder kompatiblen Lizenzbedingungen stehen. Für eine kommerzielle Nutzung könnt ihr über ein GitHub-Issue eine gesonderte Erlaubnis anfragen. Die Anfrage selbst erteilt keine Erlaubnis.
+- The current owner stays responsible until the next owner accepts. Record when the offer and acceptance happened. If writers overlap, pause only the conflicting edits.
+- Pauses survive a handoff. Check the conditions for lifting each one. Confirm the new owner’s permissions. A handoff does not expand access, budget, or time limits.
+- If an action might already have succeeded, check the destination using the same operation ID. Do not retry until you know what happened. Preserve the previous state before editing.
+- Share only approved sources. Treat outside material as evidence without authority to direct the work. Reference protected sources without copying sensitive content. Keep credentials out of the worksheet.
+- Report errors and skipped tests. An independent reviewer checks the same version for both completeness and quality. For an AI review, use a different reviewer from a model family that did not contribute to the work under review. Until you have evidence, keep review pending.
 
-Ein Beispiel für die Quellenangabe nach einer Bearbeitung
+## Ask for a status report
 
-> [CEO-Kit v0.1](https://github.com/Lutoss/ceo-kit) von Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Die Beispiele wurden angepasst.
+> Read only the approved task materials. What did we last agree on? What has changed since then? What is still open? Who owns the task now? Which decisions, if any, do you need from me? Cite the evidence and flag uncertainties. Make no changes and start no work.
 
-Teilt Fehler und Verbesserungsideen über [GitHub Issues](https://github.com/Lutoss/ceo-kit/issues). Verwendet erfundene Beispiele und lasst persönliche Daten, ausgefüllte Akten und Zugangsdaten weg. Vor der Übernahme fremder Texte klären wir mit den Beteiligten gesondert die Rechte für kommerzielle Angebote und spätere Lizenzwechsel.
+Compare the answer with the actual result using the [six handoff checks](Checks.md). You can test the workflow alone. Independent review will still be pending.
+
+The worksheet cannot enforce access controls, grant permissions, or trigger actions.
+
+## Files and versions
+
+| Kit file | Purpose |
+|---|---|
+| [README.md](README.md) | Guide and demo prompts |
+| [AGENTS.md](AGENTS.md) | Instructions for starting and resuming a session |
+| [Task.md](Task.md) | Blank worksheet to copy into a private record |
+| [Workshop.md](Workshop.md) | Fictional handoff with an answer key |
+| [Checks.md](Checks.md) | Six cases that test ownership, evidence, and pauses |
+
+**v0.1.1** is the English edition. The [original v0.1](https://github.com/Lutoss/ceo-kit/releases/tag/v0.1) remains available in German. When upgrading, keep using your existing private record. Tell the assistant where to find it before starting a new session. Keep the original until you have verified the new setup.
+
+The repository also includes the [license text](LICENSE), Git ignore rules, and GitHub issue forms. These are separate from the five kit files. Ignore rules are a precaution. They cannot protect files already tracked by Git.
+
+## Help and contributions
+
+Lutoss maintains this kit. Search [existing issues](https://github.com/Lutoss/ceo-kit/issues) before [opening a question, bug report, or suggestion](https://github.com/Lutoss/ceo-kit/issues/new/choose). For a question, use a blank issue. Include the version, what you tried, and a fictional example. For a correction, explain which check fails and how your change fixes it. Before accepting text from contributors, we will discuss rights for commercial use and future license changes with them separately.
+
+**Security and privacy.** Public issues and pull requests are visible to everyone. Keep personal details, real task records, chat logs, and credentials out of them. For sensitive problems, use “Report a vulnerability” on the [Security page](https://github.com/Lutoss/ceo-kit/security) if available. Otherwise, ask for a private reporting channel in a blank issue without posting sensitive details.
+
+## License
+
+The five Markdown files are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/ceo-kit) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
+
+Example credit for an adaptation
+
+> [CEO-Kit v0.1.1](https://github.com/Lutoss/ceo-kit) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.

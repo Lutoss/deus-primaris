@@ -1,0 +1,27 @@
+name: Report a problem
+description: Show where the guide or handoff failed with a fictional example.
+title: "[Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Use fictional details only. For sensitive problems, follow the security guidance in the README.
+  - type: input
+    id: version
+    attributes:
+      label: Kit version and affected file
+      placeholder: v0.1.1, Task.md
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: Describe the steps using a made-up task. Leave out private records, chat logs, and credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

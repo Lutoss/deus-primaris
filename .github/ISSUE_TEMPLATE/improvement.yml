@@ -1,0 +1,21 @@
+name: Suggest an improvement
+description: Describe a handoff that could work better.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: This suggestion is public. Use fictional examples. Leave out personal details, real task records, and credentials.
+  - type: textarea
+    id: need
+    attributes:
+      label: Where did you get stuck?
+      description: Mention the version or file if you know it.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: What would a better result look like?
+      description: Suggest a small change or a way to test it.
+    validations:
+      required: true

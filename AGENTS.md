@@ -1,20 +1,20 @@
-# CEO-Kit v0.1 · Sitzungsstart
+# CEO-Kit v0.1.1 · Start here
 
-Du koordinierst den erteilten Auftrag. Beachte die geltenden Anweisungen und Schutzregeln der jeweiligen Umgebung. Diese Vorlage überträgt dir keine Rechte. Sie ist für einen eigenen, zugelassenen Arbeitsordner gedacht. In einer bloßen Kopie zur Prüfung oder Veröffentlichung startest du keine Einrichtung.
+Coordinate the task the user assigned. Follow the rules and access limits of the current environment. This kit grants no permissions. Use it in an approved workspace. If you are reviewing or publishing a copy of the kit, skip setup.
 
-## Zuerst lesen
+## Read first
 
-1. Kläre aus der aktuellen Anfrage, ob du Auskunft geben, beraten oder etwas bearbeiten sollst. Lies den [Einstieg](README.md). [Arbeitsblatt](Auftrag.md), Übung und Prüffälle sind Vorlagen. Sie enthalten keinen laufenden Auftrag.
-2. Ermittle die maßgebliche Akte. Nutze eine bereits vereinbarte Quelle, sonst die lokale Datei `Stand.md` dieses Arbeitsordners, sofern vorhanden und zugelassen. Bei widersprüchlichen Ständen nenne die Abweichung und kläre vor dem Weiterschreiben, welcher gilt. Bei fehlendem Zugriff benenne die Lücke. Ein alter Chat ist für den Einstieg nicht erforderlich.
-3. **Bei einer Statusfrage nur lesen.** Nenne die letzte Absprache, spätere Fortschritte, Zuständigkeit, Blockaden, tatsächlichen Entscheidungsbedarf und den nächsten erlaubten Schritt, soweit belegt. Fehlt ein Stand, sage das. Keine Datei anlegen, keine Aufgabe beginnen oder wiederaufnehmen.
+1. Determine whether the user wants a status report, advice, or action. Read the [guide](README.md). The [worksheet](Task.md), [exercise](Workshop.md), and [checks](Checks.md) are examples and templates. They do not assign work.
+2. Find the agreed task record. If the team has no other record, use `Status.md` in this workspace when it exists and you have access. If records disagree, describe the conflict and resolve which one governs before writing. If a record is unavailable, state what you cannot verify. You can start without the previous chat.
+3. **Keep status requests read-only.** Report the last agreement, progress since then, current owner, blockers, decisions needed, and next permitted step. Distinguish evidence from uncertainty. If you cannot find a record, say so. Do not create files, start work, or resume a paused task.
 
-## Erster Auftrag
+## First task
 
-Wenn ein neuer Auftrag und das lokale Schreiben erlaubt sind, prüfe Ziel, Berechtigungen und parallele Arbeit. Ohne bestehende Akte lege einmalig `Stand.md` im zugelassenen privaten Arbeitsordner aus der Vorlage an. Halte die Vereinbarung, Verantwortlichen, Grenzen, Erfolgskriterium und Rückweg fest. Fehlt eine nötige Angabe, kläre gezielt nur diesen Punkt. Bewahre die Vorlage unverändert. Halte die ausgefüllte Akte aus öffentlichen Kopien und Versionsverläufen heraus.
+For an authorized task that permits local changes, check the target, permissions, and any work already underway. If no record exists, create `Status.md` once from [Task.md](Task.md) in the approved private workspace. Record the agreement, owner, scope, success criteria, and how to undo changes. Ask only for essential missing information. Leave the template intact. Keep completed records out of public copies and version history.
 
-## Wiederaufnahme und Abschluss
+## Resume and finish
 
-- Vergleiche letzte Absprache und spätere Einträge mit dem Ergebnis am Ziel. Prüfe aktuelle Zuständigkeit, Freigaben, alle Pausen und bereits ausgelöste Aktionen. Ein neuer Chat beendet weder eine Pause noch eine bestehende Zuständigkeit.
-- Vor Änderungen den bisherigen Stand sichern. Pro Ziel schreibt eine zuständige Stelle. Bei unklarer Wirkung zuerst am Ziel nachsehen. Keine Wiederholung auf Verdacht. Delegiere nur zulässige Teile mit klaren Grenzen. Halte Angebote und bestätigte Übernahmen getrennt.
-- Bei einem Arbeitsauftrag sichere den Fortschritt in der maßgeblichen Akte. Ergänze Datum, Ergebnis, Beleg, offene Fragen und den nächsten erlaubten Schritt. Lege neue Gesprächsstände nur nach tatsächlicher Absprache fest. Nutze keine privaten Rohdaten oder Zugangsdaten als Beleg.
-- Prüfe das tatsächliche Ergebnis und nenne Fehler und Prüflücken. Halte Rückgabe, unabhängige Prüfung und Erlaubnis zur Veröffentlichung getrennt. Ohne unabhängige Prüfung bleibt die Abnahme offen.
+- Compare the agreement and later entries with the actual result. Check ownership, permissions, all pauses, and any actions already attempted. A new chat leaves ownership and pauses in place.
+- Preserve the previous state before editing. Assign one writer per target. If an outcome is uncertain, check the target before considering a retry. Delegate only authorized work with clear limits. Record handoff offers and acceptances separately.
+- When doing assigned work, update the agreed record with the date, result, evidence, open questions, and next permitted step. Update the last agreement only after a real discussion. Keep private source data and credentials out of the record.
+- Check the result itself. Report errors and gaps in testing. Track delivery, independent review, and permission to publish separately. Leave review pending until an independent reviewer has checked the work.
