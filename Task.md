@@ -17,10 +17,11 @@ Keep these sources separate from progress. A logged fact grants no rights. Resol
 - Reviewed through log # […] · updated by […] on […]
 - Current result/version and evidence at the destination · […]
 - Current owner, active pause IDs, uncertain operation IDs, and blockers · […]
-- Next permitted step and who takes it · […]
+- Steps currently allowed and who can take them · […]
+- Maintenance needing a separate coordination assignment · […] / none
 - Decision needed from the requester · […] / none
 
-Read every later entry; later evidence takes precedence for facts. On takeover or before acting, also check older numbering, pauses, and unresolved effects against this snapshot. If the boundary is unclear, read from the beginning; preserve old entries. After authorized work, refresh through the last entry reviewed.
+Read every later entry; later evidence takes precedence for facts. On takeover or before acting, also check older numbering, pauses, and unresolved effects against this snapshot. If the boundary is unclear, read from the beginning; preserve old entries. Status reports a stale handoff without updating it. Ownership or permission to coordinate during a pause is not a maintenance assignment. After assigned work, refresh through the last entry reviewed.
 
 ## Pauses and handoff
 
@@ -38,13 +39,22 @@ Append continuously numbered, dated entries; preserve earlier ones. Before conse
 |---|---|---|---|
 | 1 | […] | […] | […] |
 
+## Prior attempt · optional
+
+Use only when a documented failed attempt affects this task's next step; otherwise omit. Reference the log or original evidence rather than keeping a second history.
+
+- Previous attempt, result, and evidence/source · […]
+- Changed test, and condition/evidence needed before trying again · […]
+
+Keep the conclusion limited to this task and the observed result. A proposed test grants no permission, lifts no pause, and establishes no rule for other projects.
+
 ## Delivery, independent review, and release
 
 Repeat for each part and exact version. Review is pending until supported by evidence.
 
 - Part/version, actual result, contributors, and model families if applicable · […]
 - Errors, skipped checks, and remaining work · […]
-- Independent reviewer, date, exact part/version, and model family if AI · pending
+- Independent reviewer, review date, exact part/version, and model family if AI · pending
 - Requirements met? Evidence or findings · pending
 - Quality fit for the intended use? Evidence or findings · pending
 - Rework or completion · […]

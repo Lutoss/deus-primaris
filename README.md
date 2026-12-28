@@ -5,9 +5,9 @@
 <h1 align="center">Deus Primaris</h1>
 
 <p align="center"><strong>Pick up an AI task in a new chat without starting over.</strong><br>
-Five Markdown files. One private record. No installation.</p>
+Five Markdown files. One private record per task. No installation.</p>
 
-<p align="center"><a href="#try-it-in-two-sessions"><strong>Try it in two sessions</strong></a> &nbsp; · &nbsp; <a href="Task.md">Worksheet</a> &nbsp; · &nbsp; <a href="Workshop.md">Workshop</a> &nbsp; · &nbsp; <a href="Checks.md">12 checks</a> &nbsp; · &nbsp; <a href="#the-covenant">The Covenant</a></p>
+<p align="center"><a href="#try-it-in-two-sessions"><strong>Try it in two sessions</strong></a> &nbsp; · &nbsp; <a href="Task.md">Worksheet</a> &nbsp; · &nbsp; <a href="Workshop.md">Workshop</a> &nbsp; · &nbsp; <a href="Checks.md">16 checks</a> &nbsp; · &nbsp; <a href="#the-covenant">The Covenant</a></p>
 
 ## Where did we leave off?
 
@@ -50,18 +50,28 @@ Check the answer against your record. It should recover your exact label and cho
 1. Choose a small, reversible task. Put a private copy of [Task.md](Task.md) in the approved location as `Status.md`, or add the missing fields to your existing record. Keep completed records and sensitive sources out of public copies and version history. Ignore rules cannot protect files already tracked by Git.
 2. Agree on the target, success criteria, writer, permissions, and recovery. Verify the writer at the agreed ownership source and with its responsible coordinator, including across task IDs. Competing records or unverified ownership block affected edits. Give contributors limits and an evidence recipient; the lead checks the combined result.
 3. Read the agreement sources, current handoff, and later numbered entries. On takeover or before acting, also check older numbering, pauses, and unresolved effects against the snapshot; if the boundary is unclear, read from the beginning. Later facts outrank a summary but grant no rights. Resolve gaps at the original source. Check uncertain effects at the destination; missing IDs are not failure, and without ID support equivalent outcome evidence or confirmation is needed before any retry.
-4. Check every pause separately. A handoff needs both an offer and acceptance. Neither a new session nor a new owner removes a pause or expands rights. Keep one writer per target.
-5. After authorized work, append evidence and refresh the handoff through the last entry reviewed. For each part/version, track requirement fulfilment, quality, and permission to release separately. Independent review needs a reviewer who did not build that part; an AI reviewer must also be from a model family that did not contribute to it.
+4. Check every pause separately. A handoff needs both an offer and acceptance. Neither a new session nor a new owner removes a pause or expands rights. Ownership or permission to coordinate during a pause is not a maintenance assignment. Keep one writer per target.
+5. After assigned work, append evidence and refresh the handoff through the last entry reviewed. For each part/version, track requirement fulfilment, quality, and permission to release separately. Independent review needs a reviewer who did not build that part; an AI reviewer must also be from a model family that did not contribute to it.
 
 Practice this with the filled record in [Workshop.md](Workshop.md), then run the [handoff checks](Checks.md). You can test retrieval alone; independent review remains pending until a qualified reviewer checks the actual version.
 
 For a real status request, use:
 
-> Read only the approved task materials. What did we agree on, what changed after the current handoff, and which evidence supports it? Who owns each target? Which pauses and uncertainties remain? What is the next permitted step, and which decision do you need from me? Change nothing and start no work.
+> Read only the approved task materials. What did we agree on, what changed after the current handoff, and which evidence supports it? Who owns each target? Which pauses and uncertainties remain? Flag a stale handoff. Which steps are currently allowed, and who can take them? Distinguish maintenance needing a separate coordination assignment and decisions needed from me. Change nothing and start no work.
+
+## Optional: What needs me across projects?
+
+Keep each project's agreed record where it already belongs. Select the records and necessary original sources explicitly; you can paste their approved paths directly into the prompt below. A tiny local link index may list those paths for convenience, but stores no copied status. Links grant no rights. There is no folder scan, new service, or automatic update.
+
+Replace the brackets with the paths you approve for this request:
+
+> What needs me? Read only these explicitly approved records and sources: [record paths and necessary source paths]. Do not search folders or follow other links. For each record, separately report the latest agreement and its original source, progress after the handoff with evidence, current owner, every active pause or uncertainty, steps currently allowed and their executors, and an actual decision needed from me, or none. Check the handoff against the log, including earlier numbering and unresolved pauses; show its reviewed boundary. Flag inaccessible records, missing sources, stale summaries or overview claims, and conflicting owners of the same target across records. Verify agreed target references within approved sources: matching filenames alone do not prove identity. Flag uncertain overlap. Do not fill gaps from an index or old summary. State what cannot be verified and which actions remain blocked. Distinguish work already allowed, maintenance needing a separate coordination assignment, and decisions only I can make. Change nothing, update no index or record, and start or resume no work.
+
+For a blind exercise with [Workshop.md](Workshop.md), provide only the two record excerpts and their displayed sources through 09:41, on paper or in an isolated context. Hide later events, Checks.md, and both answer sections; never supply the whole Workshop file as a blind test. Here, “me” is the organiser. The single-record exercise above needs no extra setup.
 
 ## Leave a useful trail
 
-If a failed attempt changes what the next person should try, add one short entry to the same record. Include what you tried, the evidence, and what would make it worth trying again.
+If a documented failed attempt changes what the next person should try on this task, use the optional field in [Task.md](Task.md). Keep it short: the attempt, result and evidence, a changed test, and the condition for trying again. Omit it when irrelevant. This is a note for the next person, not automatic learning or a rule for every project; the test still needs the task's permissions.
 
 > **Example** · Our first guide gave away the answer. A correct reply alone could not show that the assistant had read the record. We repeated the test with a time chosen privately, then checked that the assistant reported uncertainty without the record.
 
@@ -74,10 +84,12 @@ When a decision changes, link it to the earlier one. Keep the requester's stated
 | [README.md](README.md) | Guide and two-session demo |
 | [AGENTS.md](AGENTS.md) | Start, resume, and finish instructions |
 | [Task.md](Task.md) | Blank template for one private `Status.md` |
-| [Workshop.md](Workshop.md) | Fictional case with a filled short record |
-| [Checks.md](Checks.md) | Checks against that same case |
+| [Workshop.md](Workshop.md) | Two fictional records: the main case and an optional second project |
+| [Checks.md](Checks.md) | 16 checks for handoff, overview, and a documented failed attempt |
 
-**v0.2** is named **Deus Primaris**. It follows CEO-Kit v0.1.1 (English) and [v0.1](https://github.com/Lutoss/deus-primaris/releases/tag/v0.1) (German). The repository now lives at [Lutoss/deus-primaris](https://github.com/Lutoss/deus-primaris). Before creating a record, identify the existing agreed one, including an older `Stand.md`. Keep using it and preserve its old entries. Back it up, add missing fields, and verify sources and log numbering. If the reviewed boundary is unclear, read the history from the beginning before resuming. An upgrade grants no permissions.
+**Deus Primaris v0.3** adds the optional overview and prior-attempt field to v0.2. To upgrade from v0.2, back up your copy, compare local adaptations, and update the kit files to the current versions. Keep your existing agreed `Status.md` and its history; no rename, index, or extra field is required. Add the optional field only when a failed attempt affects the task. For an overview, explicitly approve the existing records and needed sources; keep status in those records alone.
+
+Earlier versions were CEO-Kit v0.1.1 (English) and [v0.1](https://github.com/Lutoss/deus-primaris/releases/tag/v0.1) (German). The repository lives at [Lutoss/deus-primaris](https://github.com/Lutoss/deus-primaris). Before creating a record, identify the existing agreed one, including an older `Stand.md`. Keep using it and preserve its old entries. Back it up, add missing required fields, and verify sources and log numbering. If the reviewed boundary is unclear, read the history from the beginning before resuming. An upgrade grants no permissions.
 
 The repository also contains [LICENSE](LICENSE), Git ignore rules, and GitHub issue forms. They are separate from the five kit files. The kit supplies no completed `Status.md`.
 
@@ -93,7 +105,7 @@ The artwork and the attributed quotation are outside the scope of the kit licens
 
 Example credit for an adaptation:
 
-> [Deus Primaris v0.2](https://github.com/Lutoss/deus-primaris) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.
+> [Deus Primaris v0.3](https://github.com/Lutoss/deus-primaris/tree/v0.3) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.
 
 ## The Covenant
 
