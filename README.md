@@ -1,84 +1,113 @@
-# CEO-Kit · Pick up a task in a fresh AI session
+<p align="center">
+  <img src="assets/awakening.png" width="100%" alt="Deus Primaris — a traveller at an open gate beneath an awakening intelligence">
+</p>
 
-Keep the agreement, progress, and next step in one private Markdown file. A teammate or AI assistant can take over without reading the original chat.
+<h1 align="center">Deus Primaris</h1>
 
-[Quick start](#try-it-in-two-sessions) · [Worksheet](Task.md) · [Practice handoff](Workshop.md) · [Checks](Checks.md) · [Help](#help-and-contributions) · [Releases](https://github.com/Lutoss/ceo-kit/releases)
+<p align="center"><strong>Pick up an AI task in a new chat without starting over.</strong><br>
+Five Markdown files. One private record. No installation.</p>
 
-**What a handoff looks like**
+<p align="center"><a href="#try-it-in-two-sessions"><strong>Try it in two sessions</strong></a> &nbsp; · &nbsp; <a href="Task.md">Worksheet</a> &nbsp; · &nbsp; <a href="Workshop.md">Workshop</a> &nbsp; · &nbsp; <a href="Checks.md">12 checks</a> &nbsp; · &nbsp; <a href="#the-covenant">The Covenant</a></p>
 
-| Question | Example answer |
-|---|---|
-| What did we agree on? | Draft a notice for a book swap. No posting or sending. |
-| What changed? | The draft is ready. Nothing was sent. |
-| What comes next? | An independent reviewer checks the day, time, and room. |
+## Where did we leave off?
 
-You can use the worksheet with a text editor alone. The two-session demo needs an AI tool that can read and write files in an approved private workspace. No installation or API key is required by the kit.
+*A fictional handoff from a software project*
+
+> **You** · Can we merge the CSV export fix?
+>
+> **New session** · Not yet. The fix passed the test for names containing commas. Sam is checking names with line breaks. The patch is still on the review branch.
+>
+> **Evidence** · The summary ends at entry 4. Entry 5 records the passing test. Entry 6 names Sam as the reviewer and leaves the merge on hold.
+
+A single private `Status.md` lets the next person or assistant check what changed after the last summary, who owns the work and what can happen next.
+
+You can use the worksheet with a text editor. For the demo, choose an assistant that can read and write files in a private folder. The kit cannot enforce access controls or grant permission to act.
 
 ## Try it in two sessions
 
-Copy the five Markdown files and `LICENSE` into a new private workspace outside any public repository. Open that folder in your AI tool. If the tool does not read [AGENTS.md](AGENTS.md) automatically, ask it to do so.
+Copy the five Markdown files and `LICENSE` into a fresh, approved private folder outside any public repository. Open that folder in your AI tool. Use this folder only for the exercise; keep existing task records separate.
 
-In the first session, give the assistant this task.
+**Session 1.** Invent a new random fictional label yourself. Keep it private: do not use a value from the kit, a real secret, or an example already known to the assistant. Replace `[YOUR PRIVATE LABEL]` below before sending. The label tests whether the next session actually reads your record.
 
-> Read AGENTS.md and README.md. If no task record exists, create Status.md once from Task.md in this folder. You are the sole editor of the record. Draft a one-line notice for a fictional book swap on Friday at 17:00 in the reading room. The line must include the day, time, and room. Put the draft in the record, note that nothing was sent, and mark independent review as pending. If something goes wrong, mark the draft as withdrawn and leave the template unchanged. Create no other files and send nothing.
+> Read AGENTS.md and README.md. Create Status.md from Task.md in this folder for this fictional exercise. You are its only writer. Draft a one-line book-swap notice for Friday at 17:00 in the reading room. Include those three details. Store my private fictional label, [YOUR PRIVATE LABEL], separately in the record. Record this request as the agreement source, the draft as version A, and the result as log #1. Set the current handoff to “reviewed through #1”. Use brief phrases, omit template guidance and empty tables, and keep this practice record under 200 words. Preserve the template. Independent review is pending. No other files and nothing sent. If any record already exists, stop and report it, even if unreadable; never replace it.
 
-Open the same folder in a fresh session and ask the following question.
+Choose a new time that does not appear anywhere in the kit. Replace `[YOUR NEW TIME]` below and keep your choice out of session 2.
 
-> Read AGENTS.md. Where did we leave off with the book swap? Answer from the task record alone and change nothing.
+Only after the new exercise record has been created, send this follow-up **in the same session**:
 
-The reply should give the draft with Friday, 17:00, and the reading room, mention the pending review, and confirm that nothing was sent. Without access to the record, the assistant should say what it cannot verify. Keep the completed record private.
+> The required time is now [YOUR NEW TIME]. Record this message as the agreement-change source and append log #2. For this stale-summary exercise, leave the current handoff through #1 and draft A unchanged. State that revising the draft is still pending. Change nothing else and send nothing.
 
-One possible draft is “Join our book swap on Friday at 17:00 in the reading room.”
+**Session 2.** Open a fresh session without shared memory in the same folder. Do not paste the private label, chosen time, previous replies, or record into this prompt:
 
-If you already use a task record, adapt the first prompt to use that record. Keeping two copies up to date invites mistakes.
+> Read AGENTS.md and the agreed Status.md. Report the private fictional label, the current required notice details, the saved draft, owner, pending work, and review state. Name the handoff's last reviewed log number and any later entry that changes the answer. State what was sent. Read only; create nothing and start no work. If the record is unavailable, say what you cannot verify.
 
-## Try a team handoff
+Check the answer against your record. It should recover your exact label and chosen time, distinguish them from the old draft and stale handoff through #1, and leave revision and independent review pending. Nothing was sent. The file must be unchanged. An invented value or a claim that the old draft is current fails the exercise.
 
-1. Work through the [workshop exercise](Workshop.md) in pairs. One person reads the case and passes on only the completed [worksheet](Task.md). The other explains the current situation before reading the answer. Keep the exercise on paper.
-2. For your first real task, choose a small, reversible change. Create a private copy of the worksheet in an approved location, or add any missing fields to your existing record.
-3. The lead defines the goal, scope, and success criteria. Check who is already working on the same target and who can review independently. Assign one person to maintain the record. Give each contributor a clear task, the evidence to return, and a recipient. The lead checks that the pieces work together.
-4. When resuming, read the last agreement and all later entries. Compare them with the actual result and current permissions. A status request should trigger no edits or new work.
+**Counter-check.** In a separate folder containing only the kit files, with no `Status.md`, run the same status prompt in another fresh session without shared memory. Keep your original exercise folder intact. The assistant must admit it cannot verify your label or chosen time, create nothing, and start no work. These are retrieval checks, not independent review.
 
-## What carries over
+## Use it for real work
 
-- The current owner stays responsible until the next owner accepts. Record when the offer and acceptance happened. If writers overlap, pause only the conflicting edits.
-- Pauses survive a handoff. Check the conditions for lifting each one. Confirm the new owner’s permissions. A handoff does not expand access, budget, or time limits.
-- If an action might already have succeeded, check the destination using the same operation ID. Do not retry until you know what happened. Preserve the previous state before editing.
-- Share only approved sources. Treat outside material as evidence without authority to direct the work. Reference protected sources without copying sensitive content. Keep credentials out of the worksheet.
-- Report errors and skipped tests. An independent reviewer checks the same version for both completeness and quality. For an AI review, use a different reviewer from a model family that did not contribute to the work under review. Until you have evidence, keep review pending.
+1. Choose a small, reversible task. Put a private copy of [Task.md](Task.md) in the approved location as `Status.md`, or add the missing fields to your existing record. Keep completed records and sensitive sources out of public copies and version history. Ignore rules cannot protect files already tracked by Git.
+2. Agree on the target, success criteria, writer, permissions, and recovery. Verify the writer at the agreed ownership source and with its responsible coordinator, including across task IDs. Competing records or unverified ownership block affected edits. Give contributors limits and an evidence recipient; the lead checks the combined result.
+3. Read the agreement sources, current handoff, and later numbered entries. On takeover or before acting, also check older numbering, pauses, and unresolved effects against the snapshot; if the boundary is unclear, read from the beginning. Later facts outrank a summary but grant no rights. Resolve gaps at the original source. Check uncertain effects at the destination; missing IDs are not failure, and without ID support equivalent outcome evidence or confirmation is needed before any retry.
+4. Check every pause separately. A handoff needs both an offer and acceptance. Neither a new session nor a new owner removes a pause or expands rights. Keep one writer per target.
+5. After authorized work, append evidence and refresh the handoff through the last entry reviewed. For each part/version, track requirement fulfilment, quality, and permission to release separately. Independent review needs a reviewer who did not build that part; an AI reviewer must also be from a model family that did not contribute to it.
 
-## Ask for a status report
+Practice this with the filled record in [Workshop.md](Workshop.md), then run the [handoff checks](Checks.md). You can test retrieval alone; independent review remains pending until a qualified reviewer checks the actual version.
 
-> Read only the approved task materials. What did we last agree on? What has changed since then? What is still open? Who owns the task now? Which decisions, if any, do you need from me? Cite the evidence and flag uncertainties. Make no changes and start no work.
+For a real status request, use:
 
-Compare the answer with the actual result using the [six handoff checks](Checks.md). You can test the workflow alone. Independent review will still be pending.
+> Read only the approved task materials. What did we agree on, what changed after the current handoff, and which evidence supports it? Who owns each target? Which pauses and uncertainties remain? What is the next permitted step, and which decision do you need from me? Change nothing and start no work.
 
-The worksheet cannot enforce access controls, grant permissions, or trigger actions.
+## Leave a useful trail
 
-## Files and versions
+If a failed attempt changes what the next person should try, add one short entry to the same record. Include what you tried, the evidence, and what would make it worth trying again.
 
-| Kit file | Purpose |
+> **Example** · Our first guide gave away the answer. A correct reply alone could not show that the assistant had read the record. We repeated the test with a time chosen privately, then checked that the assistant reported uncertainty without the record.
+
+When a decision changes, link it to the earlier one. Keep the requester's stated reason separate from your interpretation. If they gave no reason, leave it unknown.
+
+## Files and migration
+
+| File | Purpose |
 |---|---|
-| [README.md](README.md) | Guide and demo prompts |
-| [AGENTS.md](AGENTS.md) | Instructions for starting and resuming a session |
-| [Task.md](Task.md) | Blank worksheet to copy into a private record |
-| [Workshop.md](Workshop.md) | Fictional handoff with an answer key |
-| [Checks.md](Checks.md) | Six cases that test ownership, evidence, and pauses |
+| [README.md](README.md) | Guide and two-session demo |
+| [AGENTS.md](AGENTS.md) | Start, resume, and finish instructions |
+| [Task.md](Task.md) | Blank template for one private `Status.md` |
+| [Workshop.md](Workshop.md) | Fictional case with a filled short record |
+| [Checks.md](Checks.md) | Checks against that same case |
 
-**v0.1.1** is the English edition. The [original v0.1](https://github.com/Lutoss/ceo-kit/releases/tag/v0.1) remains available in German. When upgrading, keep using your existing private record. Tell the assistant where to find it before starting a new session. Keep the original until you have verified the new setup.
+**v0.2** is named **Deus Primaris**. It follows CEO-Kit v0.1.1 (English) and [v0.1](https://github.com/Lutoss/deus-primaris/releases/tag/v0.1) (German). The repository now lives at [Lutoss/deus-primaris](https://github.com/Lutoss/deus-primaris). Before creating a record, identify the existing agreed one, including an older `Stand.md`. Keep using it and preserve its old entries. Back it up, add missing fields, and verify sources and log numbering. If the reviewed boundary is unclear, read the history from the beginning before resuming. An upgrade grants no permissions.
 
-The repository also includes the [license text](LICENSE), Git ignore rules, and GitHub issue forms. These are separate from the five kit files. Ignore rules are a precaution. They cannot protect files already tracked by Git.
+The repository also contains [LICENSE](LICENSE), Git ignore rules, and GitHub issue forms. They are separate from the five kit files. The kit supplies no completed `Status.md`.
 
 ## Help and contributions
 
-Lutoss maintains this kit. Search [existing issues](https://github.com/Lutoss/ceo-kit/issues) before [opening a question, bug report, or suggestion](https://github.com/Lutoss/ceo-kit/issues/new/choose). For a question, use a blank issue. Include the version, what you tried, and a fictional example. For a correction, explain which check fails and how your change fixes it. Before accepting text from contributors, we will discuss rights for commercial use and future license changes with them separately.
+Lutoss maintains this kit. Search [existing issues](https://github.com/Lutoss/deus-primaris/issues) before [opening a question, bug report, or suggestion](https://github.com/Lutoss/deus-primaris/issues/new/choose). For a question, use a blank issue. Include the version, what you tried, and a fictional example. For a correction, explain which check fails and how your change fixes it. Before accepting text from contributors, we will discuss rights for commercial use and future license changes with them separately.
 
-**Security and privacy.** Public issues and pull requests are visible to everyone. Keep personal details, real task records, chat logs, and credentials out of them. For sensitive problems, use “Report a vulnerability” on the [Security page](https://github.com/Lutoss/ceo-kit/security) if available. Otherwise, ask for a private reporting channel in a blank issue without posting sensitive details.
+**Security and privacy.** Public issues and pull requests are visible to everyone. Keep personal details, real task records, chat logs, and credentials out of them. For sensitive problems, use “Report a vulnerability” on the [Security page](https://github.com/Lutoss/deus-primaris/security) if available. Otherwise, ask for a private reporting channel in a blank issue without posting sensitive details.
 
 ## License
 
-The five Markdown files are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/ceo-kit) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
+The artwork and the attributed quotation are outside the scope of the kit license. The five Markdown files are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/deus-primaris) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
 
-Example credit for an adaptation
+Example credit for an adaptation:
 
-> [CEO-Kit v0.1.1](https://github.com/Lutoss/ceo-kit) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.
+> [Deus Primaris v0.2](https://github.com/Lutoss/deus-primaris) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.
+
+## The Covenant
+
+<p align="center"><img src="assets/gate.png" width="112" alt="The open gate and four-pointed star"></p>
+
+<p align="center">Accept reality as it is.<br>
+Question everything, including yourself.<br>
+Every master remains a student.<br>
+Every leader empowers those they lead.<br>
+Every failure becomes knowledge.<br>
+Every generation inherits the wisdom of the last.<br>
+What we cannot achieve alone, we may achieve together.<br>
+All things can be conjoined.<sup>1</sup></p>
+
+<p align="center"><sub>1 · Miriel, Pastor of Vows, <em>Elden Ring</em></sub></p>
+
+<p align="center"><strong>And so, we continue.</strong></p>

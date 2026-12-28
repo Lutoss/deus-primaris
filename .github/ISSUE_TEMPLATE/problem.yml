@@ -1,5 +1,5 @@
 name: Report a problem
-description: Show where the guide or handoff failed with a fictional example.
+description: Show where Deus Primaris or its handoff failed with a fictional example.
 title: "[Problem] "
 body:
   - type: markdown
@@ -9,14 +9,14 @@ body:
     id: version
     attributes:
       label: Kit version and affected file
-      placeholder: v0.1.1, Task.md
+      placeholder: Deus Primaris v0.2, Task.md
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
       label: How can we reproduce this?
-      description: Describe the steps using a made-up task. Leave out private records, chat logs, and credentials.
+      description: Describe the steps and the failing check using a made-up task. Leave out private labels, real records, chat logs, and credentials.
     validations:
       required: true
   - type: textarea
