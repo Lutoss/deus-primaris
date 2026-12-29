@@ -48,6 +48,18 @@ Use only when a documented failed attempt affects this task's next step; otherwi
 
 Keep the conclusion limited to this task and the observed result. A proposed test grants no permission, lifts no pause, and establishes no rule for other projects.
 
+## Lesson under test
+
+Optional. Omit this section for routine work. If assigned to document a comparison, link to the original log entry instead of copying a second history.
+
+- Decision, earlier observation, date and source · […]
+- Proposed change, conditions, counterexample and way back · […]
+- Outcome with and without the change, evidence and remaining uncertainty · pending
+- Keep, revise, withdraw or test again · pending, with owner and authority
+- Earlier lesson affected and other decisions to recheck · […] / none
+
+Keep the original entry if later evidence changes the conclusion. A proposed change is not an agreement or a new assignment.
+
 ## Delivery, independent review, and release
 
 Repeat for each part and exact version. Review is pending until supported by evidence.

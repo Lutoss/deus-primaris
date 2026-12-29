@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: Kit version and affected file
-      placeholder: Deus Primaris v0.3, Task.md
+      placeholder: Deus Primaris v0.4, Task.md
     validations:
       required: true
   - type: textarea

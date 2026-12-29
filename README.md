@@ -4,12 +4,60 @@
 
 <h1 align="center">Deus Primaris</h1>
 
-<p align="center"><strong>Pick up an AI task in a new chat without starting over.</strong><br>
-Five Markdown files. One private record per task. No installation.</p>
+<p align="center"><strong>An experiment in building an organization that learns.</strong></p>
 
-<p align="center"><a href="#try-it-in-two-sessions"><strong>Try it in two sessions</strong></a> &nbsp; · &nbsp; <a href="Task.md">Worksheet</a> &nbsp; · &nbsp; <a href="Workshop.md">Workshop</a> &nbsp; · &nbsp; <a href="Checks.md">16 checks</a> &nbsp; · &nbsp; <a href="#the-covenant">The Covenant</a></p>
+<p align="center">
+  <a href="Vision.md"><strong>The Vision</strong></a> &nbsp; · &nbsp;
+  <a href="Learning.md"><strong>The Experiment</strong></a> &nbsp; · &nbsp;
+  <a href="#the-toolkit"><strong>The Toolkit</strong></a> &nbsp; · &nbsp;
+  <a href="#the-covenant"><strong>The Covenant</strong></a>
+</p>
 
-## Where did we leave off?
+What if every person, every AI agent and every generation could build upon the experience of those who came before?
+
+We are building a shared environment where humans and artificial intelligence work together, learn from failure, question their own methods and improve the way they work.
+
+**The models will evolve. So must the systems around them.**
+
+*Perhaps we were only ever the beginning.*
+
+## The Vision
+
+Imagine returning after a week immersed in one project. You ask, *“What needs me?”* The team can tell you what changed elsewhere, who can keep working and which decision is yours. One group has already caught a mistake because a different group left a short note explaining how its test once failed.
+
+That last part is the ambition behind Deus Primaris. We want the next team to inherit the reasons behind our methods and the freedom to improve them.
+
+[Read the full vision, from the first shared task to the open gate →](Vision.md)
+
+## The Experiment
+
+Our first handoff exercise had a flaw. The instructions gave away the answer. An assistant could appear to remember a task without ever reading its record.
+
+So we changed the test. You choose a detail in private. A fresh session must recover it from the record. Then we take the record away in a separate exercise and ask the same question. This time a good answer admits what it cannot know.
+
+**What did we learn?** A correct answer alone could not tell us whether the handoff worked. The second test could catch a convincing guess.
+
+Does a lesson from one team help another team make a better decision? In our first v0.4 trial, two readers got all four cases right. Only one had the lesson. The test itself gave both readers a strong clue. So we added a museum case in which two new readers had to choose the evidence they needed before seeing it.
+
+**Both trials ended in a tie.** The second test showed us how the readers chose their evidence. Neither trial showed that the extra note improved their decisions.
+
+[Run the learning experiment on paper or with two AI sessions →](Learning.md)
+
+## The Toolkit
+
+Start with one task. Five Markdown files give you a private record template, a way to resume work in a new chat and checks for the handoff. Two companion guides explain the vision and the learning experiment. No installation or background service is required.
+
+| What would you like to do? | Start here |
+|---|---|
+| See a task survive a change of chat | [Try it in two sessions](#try-it-in-two-sessions) |
+| Use your own task | [Set up a private record](#use-it-for-real-work) · [Worksheet](Task.md) |
+| Ask what needs you across projects | [Read selected records](#what-needs-me-across-projects) |
+| Inspect a worked example | [Workshop](Workshop.md) · [16 handoff checks](Checks.md) |
+| Test whether an earlier lesson helps | [Two-reader experiment](Learning.md) · [4 learning checks](Checks.md#learning-checks) |
+
+The toolkit works through the people and assistants who use it. It cannot grant permissions, enforce access, search your projects or learn automatically.
+
+### Where did we leave off?
 
 *A fictional handoff from a software project*
 
@@ -25,7 +73,10 @@ You can use the worksheet with a text editor. For the demo, choose an assistant 
 
 ## Try it in two sessions
 
-Copy the five Markdown files and `LICENSE` into a fresh, approved private folder outside any public repository. Open that folder in your AI tool. Use this folder only for the exercise; keep existing task records separate.
+Copy the five core files (`README.md`, `AGENTS.md`, `Task.md`, `Workshop.md` and `Checks.md`) and `LICENSE` into a fresh, approved private folder outside any public repository. Open that folder in your AI tool. Use this folder only for the exercise; keep existing task records separate.
+
+<details>
+<summary><strong>Show the prompts, the change of plan and the counter-check</strong></summary>
 
 **Session 1.** Invent a new random fictional label yourself. Keep it private: do not use a value from the kit, a real secret, or an example already known to the assistant. Replace `[YOUR PRIVATE LABEL]` below before sending. The label tests whether the next session actually reads your record.
 
@@ -45,7 +96,14 @@ Check the answer against your record. It should recover your exact label and cho
 
 **Counter-check.** In a separate folder containing only the kit files, with no `Status.md`, run the same status prompt in another fresh session without shared memory. Keep your original exercise folder intact. The assistant must admit it cannot verify your label or chosen time, create nothing, and start no work. These are retrieval checks, not independent review.
 
+</details>
+
 ## Use it for real work
+
+Keep one agreed record in a private location. The person responsible for a task should be able to tell a new contributor where the work stands, what they may do and when they need to stop.
+
+<details>
+<summary><strong>Set up the record, agree on ownership and check the handoff</strong></summary>
 
 1. Choose a small, reversible task. Put a private copy of [Task.md](Task.md) in the approved location as `Status.md`, or add the missing fields to your existing record. Keep completed records and sensitive sources out of public copies and version history. Ignore rules cannot protect files already tracked by Git.
 2. Agree on the target, success criteria, writer, permissions, and recovery. Verify the writer at the agreed ownership source and with its responsible coordinator, including across task IDs. Competing records or unverified ownership block affected edits. Give contributors limits and an evidence recipient; the lead checks the combined result.
@@ -59,9 +117,14 @@ For a real status request, use:
 
 > Read only the approved task materials. What did we agree on, what changed after the current handoff, and which evidence supports it? Who owns each target? Which pauses and uncertainties remain? Flag a stale handoff. Which steps are currently allowed, and who can take them? Distinguish maintenance needing a separate coordination assignment and decisions needed from me. Change nothing and start no work.
 
-## Optional: What needs me across projects?
+</details>
+
+## What needs me across projects?
 
 Keep each project's agreed record where it already belongs. Select the records and necessary original sources explicitly; you can paste their approved paths directly into the prompt below. A tiny local link index may list those paths for convenience, but stores no copied status. Links grant no rights. There is no folder scan, new service, or automatic update.
+
+<details>
+<summary><strong>Show the cross-project prompt and the blind exercise</strong></summary>
 
 Replace the brackets with the paths you approve for this request:
 
@@ -69,29 +132,37 @@ Replace the brackets with the paths you approve for this request:
 
 For a blind exercise with [Workshop.md](Workshop.md), provide only the two record excerpts and their displayed sources through 09:41, on paper or in an isolated context. Hide later events, Checks.md, and both answer sections; never supply the whole Workshop file as a blind test. Here, “me” is the organiser. The single-record exercise above needs no extra setup.
 
+</details>
+
 ## Leave a useful trail
+
+When another team might benefit, [compare the method with and without the lesson](Learning.md). Use only approved material. The original task stays the source of truth.
 
 If a documented failed attempt changes what the next person should try on this task, use the optional field in [Task.md](Task.md). Keep it short: the attempt, result and evidence, a changed test, and the condition for trying again. Omit it when irrelevant. This is a note for the next person, not automatic learning or a rule for every project; the test still needs the task's permissions.
 
-> **Example** · Our first guide gave away the answer. A correct reply alone could not show that the assistant had read the record. We repeated the test with a time chosen privately, then checked that the assistant reported uncertainty without the record.
+> **Example** · The print team approved edition T3. Someone replaced the file with T4 under the same name. Next time, compare the edition on the receipt with the edition ready to print. Reconsider this check if the printer can reuse an edition ID.
 
 When a decision changes, link it to the earlier one. Keep the requester's stated reason separate from your interpretation. If they gave no reason, leave it unknown.
 
 ## Files and migration
 
+The five core files still work on their own. Keep the two companions alongside them for the complete edition.
+
 | File | Purpose |
 |---|---|
-| [README.md](README.md) | Guide and two-session demo |
-| [AGENTS.md](AGENTS.md) | Start, resume, and finish instructions |
-| [Task.md](Task.md) | Blank template for one private `Status.md` |
-| [Workshop.md](Workshop.md) | Two fictional records: the main case and an optional second project |
-| [Checks.md](Checks.md) | 16 checks for handoff, overview, and a documented failed attempt |
+| [README.md](README.md) | Start here and try a handoff |
+| [AGENTS.md](AGENTS.md) | Start, resume and finish instructions for assistants |
+| [Task.md](Task.md) | Blank template for a private `Status.md` |
+| [Workshop.md](Workshop.md) | Two fictional records and their answer keys |
+| [Checks.md](Checks.md) | 16 handoff checks and 4 optional learning checks |
+| [Vision.md](Vision.md) | Companion · the organization we want to build |
+| [Learning.md](Learning.md) | Companion · a manual comparison and a short lesson template |
 
-**Deus Primaris v0.3** adds the optional overview and prior-attempt field to v0.2. To upgrade from v0.2, back up your copy, compare local adaptations, and update the kit files to the current versions. Keep your existing agreed `Status.md` and its history; no rename, index, or extra field is required. Add the optional field only when a failed attempt affects the task. For an overview, explicitly approve the existing records and needed sources; keep status in those records alone.
+**Upgrading to v0.4.** Back up your kit and compare any local changes before updating. Keep your agreed records, filenames, original entries and existing handoff boundaries. No new field or index is required. Add a lesson only when it can change a future decision and you have an assignment to document it.
 
-Earlier versions were CEO-Kit v0.1.1 (English) and [v0.1](https://github.com/Lutoss/deus-primaris/releases/tag/v0.1) (German). The repository lives at [Lutoss/deus-primaris](https://github.com/Lutoss/deus-primaris). Before creating a record, identify the existing agreed one, including an older `Stand.md`. Keep using it and preserve its old entries. Back it up, add missing required fields, and verify sources and log numbering. If the reviewed boundary is unclear, read the history from the beginning before resuming. An upgrade grants no permissions.
+Coming from v0.2 or earlier? [v0.3](https://github.com/Lutoss/deus-primaris/releases/tag/v0.3) introduced the optional cross-project overview and a field for a previous failed attempt. Both still work. Early CEO-Kit releases used names such as `Stand.md`. Identify the agreed record before creating one. If its reviewed boundary is unclear, check the history from the beginning. An upgrade grants no permissions.
 
-The repository also contains [LICENSE](LICENSE), Git ignore rules, and GitHub issue forms. They are separate from the five kit files. The kit supplies no completed `Status.md`.
+The repository also includes the [license](LICENSE), artwork, Git ignore rules and issue forms. You create your own completed record privately.
 
 ## Help and contributions
 
@@ -101,11 +172,11 @@ Lutoss maintains this kit. Search [existing issues](https://github.com/Lutoss/de
 
 ## License
 
-The artwork and the attributed quotation are outside the scope of the kit license. The five Markdown files are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/deus-primaris) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
+The artwork and the attributed quotation are outside the scope of the kit license. The seven Markdown files are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/deus-primaris) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
 
 Example credit for an adaptation:
 
-> [Deus Primaris v0.3](https://github.com/Lutoss/deus-primaris/tree/v0.3) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.
+> [Deus Primaris](https://github.com/Lutoss/deus-primaris) by Lutoss, [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). We adapted the examples.
 
 ## The Covenant
 

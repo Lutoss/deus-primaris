@@ -1,5 +1,5 @@
 name: Suggest an improvement
-description: Describe a handoff that could work better.
+description: Describe a handoff, a test or a way of learning that could work better.
 title: "[Idea] "
 body:
   - type: markdown
@@ -16,6 +16,6 @@ body:
     id: test
     attributes:
       label: What would a better result look like?
-      description: Suggest a small change or a way to test it.
+      description: Suggest a small change, how to test it and a case where it might make things worse.
     validations:
       required: true
