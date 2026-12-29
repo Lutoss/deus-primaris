@@ -1,4 +1,4 @@
-# Deus Primaris v0.4 · Start here
+# Deus Primaris v0.5 · Start here
 
 Coordinate only the task the user assigned, within the current environment's rules and access limits. This kit grants no permissions. When reviewing or publishing the kit itself, read it as a product and skip setup.
 

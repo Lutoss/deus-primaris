@@ -11,6 +11,7 @@
   <a href="Vision.md#roadmap"><strong>Roadmap</strong></a> &nbsp; · &nbsp;
   <a href="Learning.md"><strong>The Experiment</strong></a> &nbsp; · &nbsp;
   <a href="#the-toolkit"><strong>The Toolkit</strong></a> &nbsp; · &nbsp;
+  <a href="#skills-and-icons"><strong>Skills &amp; icons</strong></a> &nbsp; · &nbsp;
   <a href="#the-covenant"><strong>The Covenant</strong></a>
 </p>
 
@@ -21,6 +22,8 @@ We are building a shared environment where humans and artificial intelligence wo
 **The models will evolve. So must the systems around them.**
 
 *Perhaps we were only ever the beginning.*
+
+[**Try v0.5** · Two skills, six folder icons and a book swap](#skills-and-icons)
 
 ## The Vision
 
@@ -55,6 +58,7 @@ Start with one task. Five Markdown files give you a private record template, a w
 | See a task survive a change of chat | [Try it in two sessions](#try-it-in-two-sessions) |
 | Use your own task | [Set up a private record](#use-it-for-real-work) · [Worksheet](Task.md) |
 | Ask what needs you across projects | [Read selected records](#what-needs-me-across-projects) |
+| Check a result or review a draft | [Two skills and six folder icons](#skills-and-icons) · [6 practice cases](Checks.md#skill-checks) |
 | Inspect a worked example | [Workshop](Workshop.md) · [16 handoff checks](Checks.md) |
 | Test whether an earlier lesson helps | [Two-reader experiment](Learning.md) · [4 learning checks](Checks.md#learning-checks) |
 
@@ -147,9 +151,34 @@ If a documented failed attempt changes what the next person should try on this t
 
 When a decision changes, link it to the earlier one. Keep the requester's stated reason separate from your interpretation. If they gave no reason, leave it unknown.
 
+## Skills and icons
+
+**v0.5** adds two optional skills and six folder icons. Try them on one question from the [book swap](Workshop.md). *The notice was saved. Can we put it up?*
+
+| <img src="icons/project.png" width="48" alt=""><br>Project | <img src="icons/tasks.png" width="48" alt=""><br>Tasks | <img src="icons/agent.png" width="48" alt=""><br>Agent |
+|:---:|:---:|:---:|
+| Book swap | Revise the notice | Evening team |
+| <img src="icons/tools.png" width="48" alt=""><br>**Tools** | <img src="icons/knowledge.png" width="48" alt=""><br>**Knowledge** | <img src="icons/review.png" width="48" alt=""><br>**Review** |
+| Save receipt | What we learned | Pending |
+
+The green check labels a **Review** folder. Always read the written outcome. At 09:41, receipt #7 confirms the saved draft. Two pauses still block edits, independent review is pending and posting is forbidden.
+
+### Try one skill
+
+Open a guide below and use it as a checklist, or give its text to a fresh assistant with only the material you have permission to share. For a blind test, copy one case from [the practice page](Checks.md#skill-checks) along with its shared instructions. For cases 4–6 include the brief, reading distance and posting restriction. Keep the answer key out of both readers’ contexts.
+
+- [**Verify before done**](skills/dp-verify-before-done/SKILL.md) · “Use this guide on the notice at 09:41. What can we prove was saved, and what is still on hold? Read only.”
+- [**Project review**](skills/dp-project-review/SKILL.md) · “Review draft B just after entry #9. Does it meet the brief? What can you tell about its quality from the text alone?” A perfectly legible 17:00 sign would still give the wrong time.
+
+For repeat use, select one complete folder under [skills](skills/), including its license. Check for an existing skill of the same name first. Leave any existing copy untouched. If your client supports project skills, place the folder in an approved project skill directory and confirm the exact name before use. Otherwise open the file directly. Neither guide installs software, starts another assistant or grants access. For lessons worth keeping, use [the existing worksheet](Task.md#lesson-under-test) only when assigned to document them.
+
+### Use the icons
+
+The [icon folder](icons/) contains a transparent PNG for a local preview and a multi-size ICO for Windows for each category. Keep text labels alongside the symbols. To try one on Windows, keep its ICO in a stable local location. On a disposable folder you control, open **Properties → Customize → Change Icon** and browse to the ICO. Choose **Restore Defaults** there to undo the change. Skip this step if the option is unavailable. The kit makes no desktop changes. The kit license does not grant permission to redistribute artwork. Check the rights before sharing documents that include icons.
+
 ## Files and migration
 
-The five core files still work on their own. Keep the two companions alongside them for the complete edition.
+The five core files still work on their own. The complete edition also includes the two companion guides, optional skills and icons.
 
 | File | Purpose |
 |---|---|
@@ -157,11 +186,13 @@ The five core files still work on their own. Keep the two companions alongside t
 | [AGENTS.md](AGENTS.md) | Start, resume and finish instructions for assistants |
 | [Task.md](Task.md) | Blank template for a private `Status.md` |
 | [Workshop.md](Workshop.md) | Two fictional records and their answer keys |
-| [Checks.md](Checks.md) | 16 handoff checks and 4 optional learning checks |
+| [Checks.md](Checks.md) | 16 handoff, 4 learning and 6 skill checks |
 | [Vision.md](Vision.md) | Companion · the organization we want to build |
 | [Learning.md](Learning.md) | Companion · a manual comparison and a short lesson template |
 
-**Upgrading to v0.4.** Back up your kit and compare any local changes before updating. Keep your agreed records, filenames, original entries and existing handoff boundaries. No new field or index is required. Add a lesson only when it can change a future decision and you have an assignment to document it.
+**Upgrading to v0.5.** The two guides under [skills](skills/) and the [icons](icons/) are optional. Keep the license with each skill. No record conversion or global installation is needed.
+
+**Keeping earlier work.** Back up your kit and compare any local changes before updating. Keep your agreed records, filenames, original entries and existing handoff boundaries. No new field or index is required. Add a lesson only when it can change a future decision and you have an assignment to document it.
 
 Coming from v0.2 or earlier? [v0.3](https://github.com/Lutoss/deus-primaris/releases/tag/v0.3) introduced the optional cross-project overview and a field for a previous failed attempt. Both still work. Early CEO-Kit releases used names such as `Stand.md`. Identify the agreed record before creating one. If its reviewed boundary is unclear, check the history from the beginning. An upgrade grants no permissions.
 
@@ -175,7 +206,9 @@ Lutoss maintains this kit. Search [existing issues](https://github.com/Lutoss/de
 
 ## License
 
-The artwork and the attributed quotation are outside the scope of the kit license. The seven Markdown files are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/deus-primaris) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
+The artwork, including the folder icons, and the attributed quotation are outside the scope of the kit license. The seven Markdown files at the repository root are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en). You may use, adapt, and share them for noncommercial purposes. When sharing, credit Lutoss, link to the [original](https://github.com/Lutoss/deus-primaris) and the [license](LICENSE), and indicate any changes. Share adaptations under the same or a compatible license. You can request separate permission for commercial use through a GitHub issue. A request alone grants no permission.
+
+The two skill guides adapt [Lutoss Skills](https://github.com/Lutoss/skills) for a single reader. They carry separate MIT notices for [Verify before done](skills/dp-verify-before-done/LICENSE) and [Project review](skills/dp-project-review/LICENSE).
 
 Example credit for an adaptation:
 

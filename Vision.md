@@ -73,7 +73,9 @@ Imagine saying that to an assistant in an empty folder. It asks what you want to
 
 ### What you can try today
 
-**v0.4** introduces the vision and two [learning experiments](Learning.md). You can already [hand a task to a fresh session](README.md#try-it-in-two-sessions) and [ask what needs you across projects](README.md#what-needs-me-across-projects). Setup is manual. “Build our Home” is our ambition for v1.0.
+**v0.5** adds [two optional skills and six folder icons](README.md#skills-and-icons). You can check a claim against its evidence and assess a draft against both its brief and its intended use. The [six practice cases](Checks.md#skill-checks) work on paper.
+
+**v0.4** introduced the vision and two [learning experiments](Learning.md). You can already [hand a task to a fresh session](README.md#try-it-in-two-sessions) and [ask what needs you across projects](README.md#what-needs-me-across-projects). Setup is manual. “Build our Home” is our ambition for v1.0.
 
 ### What comes next
 
@@ -81,7 +83,6 @@ These are plans. We may change the order as we learn what works. Each step shoul
 
 | Milestone | What we want you to be able to do |
 |---|---|
-| **v0.5 · Skills and icons** | Choose a skill the team has tested, such as checking a result before calling it done. Recognize projects, tools and knowledge by shared icons, with plain names that work without them. |
 | **v0.6 · Connected tools** | See which sessions are waiting for input without gathering their records by hand. Start with a local, read-only Model Context Protocol (MCP) server for the sources you choose. |
 | **v0.7 · The experience library** | Find a lesson from another project, inspect its evidence and compare outcomes with and without it. Mark a lesson as outdated and find the decisions worth revisiting. |
 | **v0.8 · The team** | Give people and AI agents clear responsibilities. Hand work between models, bring in an independent reviewer and keep track of who may decide what. |
