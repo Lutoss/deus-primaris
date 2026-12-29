@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="Vision.md"><strong>The Vision</strong></a> &nbsp; · &nbsp;
+  <a href="Vision.md#roadmap"><strong>Roadmap</strong></a> &nbsp; · &nbsp;
   <a href="Learning.md"><strong>The Experiment</strong></a> &nbsp; · &nbsp;
   <a href="#the-toolkit"><strong>The Toolkit</strong></a> &nbsp; · &nbsp;
   <a href="#the-covenant"><strong>The Covenant</strong></a>
@@ -27,7 +28,9 @@ Imagine returning after a week immersed in one project. You ask, *“What needs 
 
 That last part is the ambition behind Deus Primaris. We want the next team to inherit the reasons behind our methods and the freedom to improve them.
 
-[Read the full vision, from the first shared task to the open gate →](Vision.md)
+One day we want you to open an empty folder and say **“Build our Home.”** You should be able to build a Home as capable as ours, with your own team, records and rules.
+
+[Read the full vision →](Vision.md) · [Follow the roadmap from v0.4 to v1.0 →](Vision.md#roadmap)
 
 ## The Experiment
 

@@ -63,4 +63,39 @@ The wider organization is our direction. The files do not run a company, manage 
 
 Our aim is to bring a practice into the toolkit when another team can use it without our private history, check the result, and tell us when it fails. If you try one, a fictional example that exposes a weakness is an especially useful [contribution](README.md#help-and-contributions).
 
+## Roadmap
+
+> **Build our Home.**
+
+Imagine saying that to an assistant in an empty folder. It asks what you want to do together, which decisions you want to keep and what it may access. You give it one project. A week later, you can pick up the work with a different assistant, see which decisions are yours and find out why the team changed its approach.
+
+**We want you to be able to build a Home as capable as the one we use ourselves.** Your people, projects, records and rules will be your own. As our Home changes, we want the useful things it learns to make that journey too.
+
+### What you can try today
+
+**v0.4** introduces the vision and two [learning experiments](Learning.md). You can already [hand a task to a fresh session](README.md#try-it-in-two-sessions) and [ask what needs you across projects](README.md#what-needs-me-across-projects). Setup is manual. “Build our Home” is our ambition for v1.0.
+
+### What comes next
+
+These are plans. We may change the order as we learn what works. Each step should be useful on its own.
+
+| Milestone | What we want you to be able to do |
+|---|---|
+| **v0.5 · Skills and icons** | Choose a skill the team has tested, such as checking a result before calling it done. Recognize projects, tools and knowledge by shared icons, with plain names that work without them. |
+| **v0.6 · Connected tools** | See which sessions are waiting for input without gathering their records by hand. Start with a local, read-only Model Context Protocol (MCP) server for the sources you choose. |
+| **v0.7 · The experience library** | Find a lesson from another project, inspect its evidence and compare outcomes with and without it. Mark a lesson as outdated and find the decisions worth revisiting. |
+| **v0.8 · The team** | Give people and AI agents clear responsibilities. Hand work between models, bring in an independent reviewer and keep track of who may decide what. |
+| **v0.9 · Headquarters** | Open one graphical view of projects, people, agents, work in progress, decisions and lessons. Follow a status back to its source. |
+| **v1.0 · Build our Home** | Set up a complete Home from this repository, try it with fictional work, then choose your own projects, tools and boundaries. |
+
+### How we will know it travels
+
+For each capability we rely on, we want to give another team the same task with fictional data and a clean start. Can they get the same result using only the public instructions and the tools we list? Can they also tell when to stop?
+
+Take the [book swap](Workshop.md). A save appears to have failed. A second team takes over. The organiser has paused edits twice, once over the room and once over the time. The new team should find the draft without repeating the save, name the current owner and explain why clearing just one pause still leaves the work on hold. Asking for an update must leave the record untouched.
+
+That example has a published answer. For the real comparison, we will give both teams a fresh case and keep the answer hidden until both have finished. If a team needs a private file from us, an unspoken convention or one of us in the room, we still have work to do.
+
+For v1.0 we will name a dated version of the Home we use and list the capabilities we rely on there. A new team must be able to set up its own Home from this repository and reproduce those capabilities. We will publish the results and any gaps. When the reference Home changes, we will add the new comparisons to the roadmap.
+
 [Return to The Covenant](README.md#the-covenant)
